@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bem vindo ao JavaScript</title>
+</head>
+
+<body onload="iniciar()">
+    <script type="text/javascript">
+        function iniciar () {
+            var x = "olá";
+            var nome = prompt("Qual o seu nome?", "julio césar");
+            alert("Olá, " + nome.toUpperCase() + ".")
+            document.write("<h1>variaveis em JavaScript</h1>");
+            document.write("A variavel agora é String: " + x + "<br>")
+            x = 12 + 13;
+            document.write("Agora é do tipo de dado inteiro: " + x + "<br>")
+            x = 4.50 + 5.25;
+            document.write("Neste momento é float:  " + x + "<br>");
+            document.write("Olá, " + nome.toUpperCase() + ".")
+
+        }
+
+    </script>
+
+</body>
+</html>
